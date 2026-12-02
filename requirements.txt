@@ -1,0 +1,13 @@
+requests
+pandas
+numpy
+scipy
+python-dotenv
+psycopg2-binary
+schedule
+nflreadpy
+matplotlib
+fastapi
+uvicorn
+kagglehub
+pyarrow
